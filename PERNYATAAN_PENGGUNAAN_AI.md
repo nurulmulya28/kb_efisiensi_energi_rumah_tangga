@@ -10,7 +10,10 @@ Nama: Nurul Mulya Azahra | NIM: E1E125095
 | Claude (Anthropic) | Pencarian rujukan dan draf awal naskah paper | Membuka setiap rujukan melalui DOI atau halaman penerbit, dan mencocokkan semua angka pada paper dengan keluaran notebook |
 
 ## Hal yang saya tulis dan kerjakan sendiri
-- [ISI dengan jujur, misalnya: rumusan masalah, pemilihan aturan dan nilai CF, analisis etika, penyuntingan akhir paper]
+- Memilih topik efisiensi energi rumah tangga dan merumuskan masalah, pertanyaan penelitian, serta tujuan penelitian.
+- Memilih dataset.
+- Memilih kedua model (HistGradientBoosting dan EBM).
+- Menyusun poster.
 
 ## Pernyataan
 Seluruh angka pada paper dan poster berasal dari keluaran kode di repositori ini. Seluruh rujukan telah saya periksa keberadaannya sendiri.
