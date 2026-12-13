@@ -3,7 +3,7 @@
 ## Sumber dan lisensi
 - Asal data: dataset publik "Energy-consumption-prediction" (berkas `Energy_consumption.csv`) di Kaggle, pengunggah `mrsimple07`. Datanya sintetis (dibuat dengan NumPy dan Python), bukan hasil pengukuran rumah nyata.
 - Tautan: https://www.kaggle.com/datasets/mrsimple07/energy-consumption-prediction
-- Lisensi: [ISI LISENSI SESUAI TULISAN "License" DI PANEL KANAN HALAMAN KAGGLE]
+- Lisensi: Apache 2.0
 - Alasan memakai data sintetis: data konsumsi listrik rumah tangga yang nyata dan terbuka sulit didapat, sedangkan dataset ini bersifat publik dan memuat suhu, okupansi, HVAC, dan konsumsi energi, sehingga cukup untuk mendemonstrasikan sistem cerdas klasifikasi dan penalaran berbasis aturan.
 
 ## Perbedaan berkas ini dengan berkas asli Kaggle
